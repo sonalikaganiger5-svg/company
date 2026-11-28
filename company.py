@@ -1,18 +1,16 @@
-name = input("enter the farmer")
-quantity = float(input("enter the quantity:"))
-liters = int(input("enter the liters:"))
-additional_cost = float(input("enter the additional cost:"))
-customer = input("enter the number of customer:")
+name = input("Enter the farmer name: ")
+quantity = float(input("Enter the quantity: "))
+liters = float(input("Enter the liters: "))
+additional_cost = float(input("Enter the additional cost: "))
+number_of_customers = int(input("Enter the number of customers: "))
 
-payment = quantity*liters+additional_cost
-customer = int(customer) * 100
-customer = int(customer)
-        
+payment = quantity * liters + additional_cost
+final_payment = payment * number_of_customers
 
-
-print("name:",name)
-print("quantity:",quantity,"milk")
-print("liters:",liters,"per liters")
-print("payment",payment)
-print("customer:",customer)
+print("name:", name)
+print("quantity:", quantity, "milk")
+print("liters:", liters, "per liters")
+print("payment:", payment)
+print("number of customers:", number_of_customers)
+print("final total:", final_payment)
 
